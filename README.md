@@ -1,16 +1,67 @@
-# React + Vite
+# Tugas Tracker – Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Proyek ini adalah aplikasi **task tracker** sederhana yang digunakan untuk mencatat, mengelola, dan melacak tugas.
 
-Currently, two official plugins are available:
+Frontend dibuat menggunakan **React + Vite** sesuai ketentuan Checkpoint 1 (CP1).  
+Pada tahap ini, aplikasi belum memiliki fitur, karena CP1 hanya mewajibkan saya untuk inisialisasi proyek & struktur folder.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+# Struktur Folder Frontend
 
-## React Compiler
+tugas-tracker-frontend/
+│
+├── public/
+│   └── vite.svg             # Logo default Vite
+│
+├── src/
+│   ├── assets/              # Asset (gambar, ikon, dll)
+│   ├── App.jsx              # Komponen utama aplikasi
+│   ├── App.css              # Style untuk App.jsx
+│   ├── main.jsx             # Entry point React
+│   └── index.css            # Global CSS
+│
+├── index.html               # HTML utama aplikasi
+├── package.json             # Daftar dependencies & scripts
+├── vite.config.js           # Konfigurasi Vite
+└── README.md                # Dokumentasi proyek
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# Penjelasan Setiap Folder dan File
 
-## Expanding the ESLint configuration
+### **`public/`**
+Berisi file statis yang dapat diakses langsung oleh browser.  
+File pada folder ini tidak diolah oleh React/Vite.  
+- `vite.svg` → ikon default dari template Vite.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### **`src/`**
+Folder utama tempat semua kode frontend React berada.
+
+#### **`assets/`**
+Tempat untuk menyimpan asset seperti gambar atau ikon yang digunakan dalam komponen.
+
+#### **`App.jsx`**
+Komponen utama aplikasi (**root component**) yang akan dirender pertama kali saat aplikasi dijalankan.
+
+#### **`App.css`**
+File CSS yang berisi styling khusus untuk komponen `App.jsx`.
+
+#### **`main.jsx`**
+Entry point aplikasi React.  
+Di sinilah React melakukan *mount* aplikasi ke elemen `#root` di `index.html`.
+
+#### **`index.css`**
+Berisi **global styling** yang berlaku untuk seluruh aplikasi.
+
+### **`index.html`**
+File HTML utama di mana React dirender.  
+React akan masuk ke dalam elemen `<div id="root"></div>` di file ini.
+
+### **`package.json`**
+File konfigurasi proyek yang berisi:
+- daftar dependency (React, Vite, dsb.)
+- script seperti `npm run dev` dan `npm run build`
+
+### **`vite.config.js`**
+Konfigurasi untuk Vite.  
+Biasanya dibiarkan default untuk project dasar.
+
+### **`README.md`**
+Dokumentasi proyek yang menjelaskan deskripsi singkat dan struktur folder.
